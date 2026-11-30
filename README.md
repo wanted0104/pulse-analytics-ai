@@ -23,6 +23,6 @@ MIT © 2026 O'Neil
 
 ### Staging Telemetry
 <!-- BENCHMARK_START -->
-- **Gateway Latency Baseline**: 25ms (Updated 2026-11-29)
+- **Gateway Latency Baseline**: 20ms (Updated 2026-11-30)
 - **Proxy Stream Uptime**: 99.98%
 <!-- BENCHMARK_END -->
